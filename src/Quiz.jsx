@@ -4,7 +4,7 @@ import Keyboard from './Keyboard';
 import Braille from './Braille';
 import Semaphore from './Semaphore';
 
-export default function Quiz({ score, setScore, questionPatternWeights }) {
+export default function Quiz({ score, setScore, questionPatternWeights, onOpenSettings }) {
   const [question, setQuestion] = useState(null);
   const [answer, setAnswer] = useState(null);
   const [missed, setMissed] = useState(false);
@@ -85,6 +85,7 @@ export default function Quiz({ score, setScore, questionPatternWeights }) {
     <>
       <header>
         <span id="score-display">{score.right} ✔️  {score.wrong} ❌</span>
+        <button id="settings-button" onClick={onOpenSettings}>⚙️ Settings</button>
       </header>
       <article>
         <div id="question-type">{question.questionType}</div>

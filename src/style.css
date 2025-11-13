@@ -205,3 +205,114 @@ footer button:active {
 #gold-answer .semaphore-wrapper .person {
   fill: red;
 }
+
+/* ################################ */
+/* settings page */
+
+#settings-button {
+  font-size: 0.6rem;
+  border: none;
+  border-radius: 3px;
+  padding: 5px 10px;
+  margin-left: 10px;
+  background: #eee;
+}
+
+#settings-button:hover {
+  background: #ddd;
+}
+
+#settings-button:active {
+  background: #ccc;
+}
+
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.settings-container header {
+  padding: 15px;
+  border-bottom: 2px solid #eee;
+}
+
+.settings-container h1 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.settings-content {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.settings-content h2 {
+  font-size: 0.7rem;
+  margin: 0 0 10px 0;
+}
+
+.settings-description {
+  font-size: 0.5rem;
+  color: #666;
+  margin: 0 0 20px 0;
+  line-height: 1.4;
+}
+
+.settings-weights {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.weight-input-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.weight-input-row label {
+  font-size: 0.55rem;
+  flex: 1;
+  text-align: left;
+}
+
+.weight-input-row input {
+  width: 100px;
+  font-size: 0.6rem;
+  padding: 8px;
+  border: 2px solid #ddd;
+  border-radius: 3px;
+  font-family: 'Roboto Mono', monospace;
+}
+
+.weight-input-row input:focus {
+  outline: none;
+  border-color: #424242;
+}
+
+.settings-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.settings-buttons button {
+  font-size: 0.6rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.settings-buttons button:hover {
+  background: #ddd;
+}
+
+.settings-buttons button:active {
+  background: #ccc;
+}
